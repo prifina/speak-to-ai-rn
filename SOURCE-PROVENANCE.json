@@ -1,0 +1,14 @@
+{
+  "application": "speak-to-ai-rn",
+  "current_source_version": "1.0 (8)",
+  "latest_accepted_apple_version": "1.0 (11)",
+  "source_baseline_commit": "0e06ca8d4994ce59929d1ccc6a999be59a88c9b8",
+  "publication_date": "2026-12-23",
+  "publication_changes": [
+    "Verified native SpeakToAI app identity; accepted release11 source remains unlocated. No false version bump. Complete reachable Git credential scan had zero findings.",
+    "Personal twin presets, captured responses, avatars, biographies and owner identifiers replaced with synthetic offline fixtures; company presets empty.",
+    "Production navigation requires explicitly supplied authorized public twin configuration and fails unavailable without it."
+  ],
+  "release_status": "Source publication only; no new binary uploaded.",
+  "original_worktrees_preserved": true
+}
